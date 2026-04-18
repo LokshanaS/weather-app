@@ -1,4 +1,4 @@
-const apiKey = "fd3de098556da4282d7909e5163fa78f";
+// remove old apiKey line
 
 // 🔍 Search
 async function getWeather() {
